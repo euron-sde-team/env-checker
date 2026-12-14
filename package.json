@@ -1,0 +1,20 @@
+{
+  "name": "euron-env-checker",
+  "version": "1.0.0",
+  "description": "Compares a project's .env with .env.example and lists missing or extra settings.",
+  "type": "commonjs",
+  "bin": {
+    "euron-env-checker": "bin/cli.js"
+  },
+  "main": "src/checker.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/euron-sde-team/euron-env-checker.git"
+  },
+  "homepage": "https://github.com/euron-sde-team/euron-env-checker#readme",
+  "keywords": ["env", "dotenv", "checker", "developer-tool"]
+}
