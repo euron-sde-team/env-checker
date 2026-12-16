@@ -12,7 +12,7 @@
   <rect width="1280" height="320" fill="url(#bg)"/>
   <rect x="0" y="316" width="1280" height="4" fill="url(#accent)"/>
   <g font-family="Menlo, Monaco, 'Courier New', monospace">
-    <text x="640" y="128" text-anchor="middle" fill="#e9e4f8" font-size="52" font-weight="bold">euron-env-checker</text>
+    <text x="640" y="128" text-anchor="middle" fill="#e9e4f8" font-size="52" font-weight="bold">env-checker</text>
     <text x="640" y="178" text-anchor="middle" fill="#b9a8e8" font-size="22">Compares .env with .env.example and lists missing or extra settings</text>
     <text x="640" y="230" text-anchor="middle" fill="#7c6aa8" font-size="17">zero dependencies · node:test · CI-friendly exit codes · built with Euron Code</text>
   </g>

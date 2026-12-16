@@ -5,18 +5,18 @@ const path = require("node:path");
 const { compareFiles } = require("../src/checker.js");
 
 function printHelp() {
-  console.log(`euron-env-checker - compare a project's .env with .env.example
+  console.log(`env-checker - compare a project's .env with .env.example
 
 Usage:
-  euron-env-checker [directory]        Directory to check (default: current directory)
+  env-checker [directory]        Directory to check (default: current directory)
 
 Exit codes:
   0  .env is in sync with .env.example
   1  missing or extra keys found (or files missing / bad usage)
 
 Examples:
-  euron-env-checker
-  euron-env-checker ./my-project
+  env-checker
+  env-checker ./my-project
 `);
 }
 

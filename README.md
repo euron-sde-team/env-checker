@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="euron-env-checker: compares a project's .env with .env.example and lists missing or extra settings" width="100%">
+  <img src="docs/assets/banner.svg" alt="env-checker: compares a project's .env with .env.example and lists missing or extra settings" width="100%">
 </p>
 
 <p align="center">
@@ -9,9 +9,9 @@
   <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-zero-2ea44f?style=flat">
   <img alt="Tests" src="https://img.shields.io/badge/tests-19_passing-34d399?style=flat">
   <br>
-  <a href="https://github.com/euron-sde-team/euron-env-checker/stargazers"><img alt="Star this repo" src="https://img.shields.io/github/stars/euron-sde-team/euron-env-checker?style=social&label=Star%20this%20repo"></a>
-  <a href="https://github.com/euron-sde-team/euron-env-checker/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/euron-sde-team/euron-env-checker?style=flat&color=8b5cf6"></a>
-  <a href="https://github.com/euron-sde-team/euron-env-checker/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-34d399?style=flat"></a>
+  <a href="https://github.com/euron-sde-team/env-checker/stargazers"><img alt="Star this repo" src="https://img.shields.io/github/stars/euron-sde-team/env-checker?style=social&label=Star%20this%20repo"></a>
+  <a href="https://github.com/euron-sde-team/env-checker/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/euron-sde-team/env-checker?style=flat&color=8b5cf6"></a>
+  <a href="https://github.com/euron-sde-team/env-checker/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-34d399?style=flat"></a>
   <a href="https://euron.one/code-agent"><img alt="Built with Euron Code" src="https://img.shields.io/badge/built_with-Euron_Code-6d28d9?style=flat"></a>
 </p>
 
@@ -23,7 +23,7 @@
   <b><a href="#-tests">Tests</a></b>
 </p>
 
-**euron-env-checker** is a zero-dependency developer tool that compares a project's
+**env-checker** is a zero-dependency developer tool that compares a project's
 `.env` with its `.env.example` and lists the settings that are **missing** from `.env`
 or **extra** in it. Values are never read or printed — only key names are compared —
 so no secret ever reaches the output.
@@ -31,11 +31,11 @@ so no secret ever reaches the output.
 ## ⚡ Quickstart
 
 ```bash
-git clone https://github.com/euron-sde-team/euron-env-checker.git
-cd euron-env-checker
-npm link                    # puts `euron-env-checker` on your PATH
-euron-env-checker           # check the current directory
-euron-env-checker ./my-app  # check a specific project
+git clone https://github.com/euron-sde-team/env-checker.git
+cd env-checker
+npm link                    # puts `env-checker` on your PATH
+env-checker           # check the current directory
+env-checker ./my-app  # check a specific project
 ```
 
 No `npm install` needed: the tool has zero dependencies and runs on Node.js 18+.
@@ -94,7 +94,7 @@ filesystem layer (missing files raise helpful errors).
 
 ## 📚 Table of contents
 
-- [Why euron-env-checker](#-why-euron-env-checker)
+- [Why env-checker](#-why-env-checker)
 - [Quickstart](#-quickstart)
 - [What it checks](#-what-it-checks)
 - [Screenshots](#️-screenshots)
