@@ -78,6 +78,16 @@ Covering the parser (quotes, comments, `export`, duplicates, invalid lines, empt
 input), the comparison (missing, extra, in-sync, boundary cases) and the
 filesystem layer (missing files raise helpful errors).
 
+## 🏗️ Architecture
+
+Zero dependencies by design: the CLI reads both files with Node's `fs`, parses
+each into a key map with a tolerant line parser (quotes, comments, `export`,
+duplicates, last-wins), and diffs the two key sets — values are never read, so
+no secret can reach the output. Parser, comparison and filesystem layer are
+separate modules, which keeps every test offline and deterministic.
+
+Full architecture document → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+
 <h3 align="center">Built with Euron Code</h3>
 
 <p align="center">This repository was built with <b><a href="https://euron.one/code-agent">Euron Code</a></b>, the terminal coding agent for Euron students — from the people who build these platforms. If you like how this repository is built, come and see what we build with it.</p>
@@ -100,6 +110,7 @@ filesystem layer (missing files raise helpful errors).
 - [Screenshots](#️-screenshots)
 - [Exit codes](#-exit-codes)
 - [Tests](#-tests)
+- [Architecture](docs/ARCHITECTURE.md)
 - [Contributing](#-contributing)
 - [License](#-license)
 
