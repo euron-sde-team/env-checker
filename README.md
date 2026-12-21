@@ -88,6 +88,13 @@ separate modules, which keeps every test offline and deterministic.
 
 Full architecture document → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
+### Design decisions
+
+- **Zero dependencies** — Node's built-in `fs` module, no external parser library. The CLI parses `.env` files itself (quotes, comments, `export`, duplicates, last-wins).
+- **Values are never read** — the parser extracts key names only, never values. No secret can reach the output; the report shows key presence, not contents.
+- **Separate modules** — parser, comparison and filesystem layer are separate modules, which keeps every test offline and deterministic. No mocking library needed.
+- **Exit codes for CI** — exit 0 if keys match, exit 1 if they differ. Drop it into a CI pipeline to catch `.env.example` drift before deploy.
+
 <h3 align="center">Built with Euron Code</h3>
 
 <p align="center">This repository was built with <b><a href="https://euron.one/code-agent">Euron Code</a></b>, the terminal coding agent for Euron students — from the people who build these platforms. If you like how this repository is built, come and see what we build with it.</p>
